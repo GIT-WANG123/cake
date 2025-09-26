@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "购物车",
+  "enablePullDownRefresh": false,
+  "navigationBarBackgroundColor": "#f5deb3",
+  "navigationBarTextStyle": "black",
+  "usingComponents": {}
+}

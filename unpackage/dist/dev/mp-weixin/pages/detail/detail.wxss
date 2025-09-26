@@ -1,0 +1,197 @@
+/**
+ * 这里是uni-app内置的常用样式变量
+ *
+ * uni-app 官方扩展插件及插件市场（https://ext.dcloud.net.cn）上很多三方插件均使用了这些样式变量
+ * 如果你是插件开发者，建议你使用scss预处理，并在插件代码中直接使用这些变量（无需 import 这个文件），方便用户通过搭积木的方式开发整体风格一致的App
+ *
+ */
+/**
+ * 如果你是App开发者（插件使用者），你可以通过修改这些变量来定制自己的插件主题，实现自定义主题功能
+ *
+ * 如果你的项目同样使用了scss预处理，你也可以直接在你的 scss 代码中使用如下变量，同时无需 import 这个文件
+ */
+/* 颜色变量 */
+/* 行为相关颜色 */
+/* 文字基本颜色 */
+/* 背景颜色 */
+/* 边框颜色 */
+/* 尺寸变量 */
+/* 文字尺寸 */
+/* 图片尺寸 */
+/* Border Radius */
+/* 水平间距 */
+/* 垂直间距 */
+/* 透明度 */
+/* 文章场景相关 */
+.detail-container.data-v-eca06f3c {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: #f5f5f5;
+}
+.detail-container .topbar.data-v-eca06f3c {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 10000;
+  background: #fff;
+  height: 96rpx;
+  box-shadow: 0px 2px 4px 0px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+.detail-container .topbar image.data-v-eca06f3c {
+  width: 60rpx;
+  height: 60rpx;
+  margin-top: 18rpx;
+}
+.detail-container .fill.data-v-eca06f3c {
+  width: 100%;
+  height: 96rpx;
+}
+.detail-container .swiper-container.data-v-eca06f3c {
+  width: 100%;
+}
+.detail-container .swiper-container .swiper.data-v-eca06f3c {
+  height: 500rpx;
+}
+.detail-container .swiper-container .swiper .swiper-item.data-v-eca06f3c {
+  width: 100%;
+  height: 100%;
+}
+.detail-container .swiper-container .swiper .swiper-item image.data-v-eca06f3c {
+  width: 100%;
+  height: 100%;
+}
+.detail-container .product-info.data-v-eca06f3c {
+  background-color: #fff;
+  padding: 30rpx;
+  margin-bottom: 20rpx;
+}
+.detail-container .product-info .product-name.data-v-eca06f3c {
+  font-size: 36rpx;
+  font-weight: bold;
+  color: #322418;
+  margin-bottom: 15rpx;
+}
+.detail-container .product-info .product-description.data-v-eca06f3c {
+  font-size: 28rpx;
+  color: #666;
+  margin-bottom: 20rpx;
+}
+.detail-container .product-info .price-section.data-v-eca06f3c {
+  display: flex;
+  align-items: baseline;
+}
+.detail-container .product-info .price-section .price.data-v-eca06f3c {
+  font-size: 40rpx;
+  color: #C69C6D;
+  font-weight: bold;
+  margin-right: 10rpx;
+}
+.detail-container .product-info .price-section .size.data-v-eca06f3c {
+  font-size: 24rpx;
+  color: #b2b2b2;
+}
+.detail-container .product-detail.data-v-eca06f3c {
+  background-color: #fff;
+  padding: 30rpx;
+  margin-bottom: 120rpx;
+}
+.detail-container .product-detail .section-title.data-v-eca06f3c {
+  font-size: 32rpx;
+  font-weight: bold;
+  color: #322418;
+  margin-bottom: 20rpx;
+  border-left: 6rpx solid #C69C6D;
+  padding-left: 15rpx;
+}
+.detail-container .product-detail .detail-content.data-v-eca06f3c {
+  font-size: 28rpx;
+  color: #666;
+  line-height: 1.6;
+}
+.detail-container .action-bar.data-v-eca06f3c {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20rpx;
+  box-shadow: 0px -2px 10px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+}
+.detail-container .action-bar .action-left.data-v-eca06f3c {
+  display: flex;
+  align-items: center;
+}
+.detail-container .action-bar .action-left .action-item.data-v-eca06f3c {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-right: 40rpx;
+  position: relative;
+  padding: 10rpx 20rpx;
+}
+.detail-container .action-bar .action-left .action-item text.data-v-eca06f3c {
+  font-size: 24rpx;
+  color: #666;
+}
+.detail-container .action-bar .action-left .action-item .cart-badge.data-v-eca06f3c {
+  position: absolute;
+  top: -10rpx;
+  right: -10rpx;
+  background-color: #e74c3c;
+  color: #fff;
+  border-radius: 50%;
+  width: 36rpx;
+  height: 36rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20rpx;
+}
+.detail-container .action-bar .action-right.data-v-eca06f3c {
+  display: flex;
+  align-items: center;
+}
+.detail-container .action-bar .action-right button.data-v-eca06f3c {
+  margin-left: 20rpx;
+  border-radius: 50rpx;
+  font-size: 28rpx;
+  padding: 20rpx 40rpx;
+}
+.detail-container .action-bar .action-right .add-cart-btn.data-v-eca06f3c {
+  background-color: #ffb300;
+  color: #fff;
+  border: none;
+}
+.detail-container .action-bar .action-right .buy-now-btn.data-v-eca06f3c {
+  background-color: #C69C6D;
+  color: #fff;
+  border: none;
+}
+.error-page.data-v-eca06f3c {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  text-align: center;
+}
+.error-page text.data-v-eca06f3c {
+  font-size: 32rpx;
+  color: #666;
+  margin-bottom: 40rpx;
+}
+.error-page .back-btn.data-v-eca06f3c {
+  background-color: #C69C6D;
+  color: white;
+  border: none;
+  border-radius: 50rpx;
+  padding: 20rpx 40rpx;
+  font-size: 28rpx;
+}
